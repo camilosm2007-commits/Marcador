@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcador Karate Full Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="round-box">
+      <span>Round:</span>
+      <button onclick="changeRound(-1)">-</button>
+      <strong id="round">1</strong>
+      <button onclick="changeRound(1)">+</button>
+    </div>
+
+    <div class="timer-box">
+      <div class="timer" id="timer">02:00</div>
+      <button class="btn-start" id="toggleBtn" onclick="toggleTimer()">Iniciar</button>
+      <button class="btn-reset" onclick="resetTimer()">Reiniciar reloj</button>
+    </div>
+  </header>
+
+  <main class="board">
+    <section class="corner red">
+      <div class="corner-header">
+        <span class="corner-title">ROJO (AKA)</span>
+      </div>
+      <div class="score" id="score-red">0</div>
+      <div class="controls">
+        <button class="btn-plus" onclick="addScore('red', 1)">+1</button>
+        <button class="btn-plus" onclick="addScore('red', 2)">+2</button>
+        <button class="btn-plus" onclick="addScore('red', 3)">+3</button>
+        <button onclick="addScore('red', -1)">-1</button>
+        <button class="btn-reset" onclick="resetScore('red')">Reiniciar puntos</button>
+      </div>
+      <div class="fouls">
+        <span>Faltas / Avisos: <strong id="fouls-red">0</strong></span>
+        <div>
+          <button onclick="addFoul('red', 1)">+ Falta</button>
+          <button onclick="addFoul('red', -1)">-1</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="corner blue">
+      <div class="corner-header">
+        <span class="corner-title">AZUL (AO)</span>
+      </div>
+      <div class="score" id="score-blue">0</div>
+      <div class="controls">
+        <button class="btn-plus" onclick="addScore('blue', 1)">+1</button>
+        <button class="btn-plus" onclick="addScore('blue', 2)">+2</button>
+        <button class="btn-plus" onclick="addScore('blue', 3)">+3</button>
+        <button onclick="addScore('blue', -1)">-1</button>
+        <button class="btn-reset" onclick="resetScore('blue')">Reiniciar puntos</button>
+      </div>
+      <div class="fouls">
+        <span>Faltas / Avisos: <strong id="fouls-blue">0</strong></span>
+        <div>
+          <button onclick="addFoul('blue', 1)">+ Falta</button>
+          <button onclick="addFoul('blue', -1)">-1</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="footer-actions">
+    <button class="btn-reset" onclick="resetScores()">Reiniciar ambos marcadores</button>
+    <button class="btn-danger" onclick="resetMatch()">Nuevo combate (reiniciar todo)</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
