@@ -20,6 +20,15 @@
       <button class="btn-start" id="toggleBtn" onclick="toggleTimer()">Iniciar</button>
       <button class="btn-reset" onclick="resetTimer()">Reiniciar reloj</button>
     </div>
+
+    <div class="custom-time-box">
+      <label for="customMinutes">Duración round:</label>
+      <input type="number" id="customMinutes" min="0" max="59" value="2" aria-label="Minutos" />
+      <span>:</span>
+      <input type="number" id="customSeconds" min="0" max="59" value="0" aria-label="Segundos" />
+      <button class="btn-apply" onclick="applyCustomTime()">Aplicar tiempo</button>
+      <button class="btn-reset" onclick="testBell()" title="Probar sonido de campana">Campana</button>
+    </div>
   </header>
 
   <main class="board">
