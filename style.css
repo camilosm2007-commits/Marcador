@@ -22,7 +22,7 @@ header {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .round-box {
@@ -36,6 +36,7 @@ header {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-wrap: wrap;
 }
 
 .timer {
@@ -46,6 +47,29 @@ header {
   padding: 6px 16px;
   border-radius: 8px;
   border: 1px solid #2d3748;
+}
+
+.custom-time-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: #141920;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #2a3342;
+}
+
+.custom-time-box input[type="number"] {
+  width: 56px;
+  padding: 8px 6px;
+  border-radius: 6px;
+  border: 1px solid #3f4b5e;
+  background: #0d1015;
+  color: #f9fafb;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
 }
 
 button {
@@ -65,6 +89,7 @@ button:hover {
 
 .btn-start { background: #16a34a; }
 .btn-pause { background: #d97706; }
+.btn-apply { background: #2563eb; }
 .btn-reset { background: #4b5563; }
 
 .board {
