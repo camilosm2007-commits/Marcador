@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #111418;
+  color: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 16px;
+  gap: 16px;
+}
+
+header {
+  background: #1c222b;
+  padding: 14px 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.round-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+}
+
+.timer-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.timer {
+  font-size: 2.4rem;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+  background: #0d1015;
+  padding: 6px 16px;
+  border-radius: 8px;
+  border: 1px solid #2d3748;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #374151;
+}
+
+button:hover {
+  filter: brightness(1.12);
+}
+
+.btn-start { background: #16a34a; }
+.btn-pause { background: #d97706; }
+.btn-reset { background: #4b5563; }
+
+.board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+}
+
+.corner {
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  border: 2px solid transparent;
+}
+
+.red {
+  background: #2a1215;
+  border-color: #dc2626;
+}
+
+.blue {
+  background: #101d30;
+  border-color: #2563eb;
+}
+
+.corner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.corner-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.score {
+  font-size: 5rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 8px 0;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.red .btn-plus { background: #dc2626; }
+.blue .btn-plus { background: #2563eb; }
+
+.fouls {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-danger {
+  background: #991b1b;
+}
